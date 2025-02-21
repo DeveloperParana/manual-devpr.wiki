@@ -1,5 +1,4 @@
 <p><i>⚠️ Esta página está em melhorias! Todos são convidados a editar e contribuir</i></p>
----
 
 # Como contribuir com a comunidade?
 
