@@ -11,6 +11,14 @@ Este guia tem como objetivo reunir todas as informações importantes para parti
 Todos são convidados a adicionar e editar itens neste guia! Se você tiver algo a compartilhar, sinta-se à vontade para contribuir.
 </p>
 
+---
+
+## Ainda não conhece o DevParaná?
+
+Acesse aqui a <a href="https://github.com/DeveloperParana/guia-devpr/wiki/Página-do-participantes">Página do Participante</a> para saber mais!
+
+--- 
+
 ## Conheça as formas de interagir com a comunidade
 
 <table style="border:0">
