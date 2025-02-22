@@ -17,6 +17,10 @@ Todos são convidados a adicionar e editar itens neste guia! Se você tiver algo
 
 Acesse aqui a <a href="https://github.com/DeveloperParana/guia-devpr/wiki/Página-do-participantes">Página do Participante</a> para saber mais!
 
+
+## Tem um feedback? 
+
+### Você pode deixar de forma anônima <a href="https://forms.gle/c4q6KnkmSKThN7np7" target="_blank">nesse formulário!</a>
 --- 
 
 ## Conheça as formas de interagir com a comunidade
