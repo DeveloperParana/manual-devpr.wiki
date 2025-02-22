@@ -1,2 +1,28 @@
+## Solicitando acesso
+
 Primeiro passo, tenha certeza que já é membro em www.meetup.com/developerparana.
-Então, entre em contato com
+
+Então, solicite pelo [Whatsapp](https://web.whatsapp.com/send?phone=5546999362033) a permissão para se tornar um organizador de eventos.
+
+<strike>Precisamos criar uma maneira de permitir essa solicitação sem depender de uma única pessoa, um grupo no WhatsApp talvez?</strike>
+
+## Imagem de divulgação
+
+A imagem de divulgação segue o padrão do Meetup.com, que tem o tamanho **1200x675 px**.
+
+Você pode criar a sua própria imagem, mas se preferir, pode utilizar [esse modelo disponível no Canva](https://www.canva.com/design/DAGf29AGy0s/IVzCDhBB44DbpJd6824yaQ/edit?utm_content=DAGf29AGy0s&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
+
+---
+
+⚠️ Caso você seja um afiliado, você pode solicitar uma conta premium do Canva gratuitamente através do seu email **@devpr.org**.
+
+Conheça todos os benefícios [clicando aqui](https://github.com/DeveloperParana/manual-devpr/wiki/Manual-do-voluntário#benefícios).
+
+---
+
+Exemplo de imagem customizada pelo próprio grupo:
+
+<img width="666" alt="image" src="https://github.com/user-attachments/assets/daef68a6-4ec7-41a3-a5a1-b36cde492eea" />
+
+
+
