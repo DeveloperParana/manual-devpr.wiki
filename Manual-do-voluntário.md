@@ -24,7 +24,7 @@ Nossa missão é fortalecer o mercado e gerar oportunidades para todas as pessoa
 É uma pessoa que se dedica a comunidade e é reconhecida como liderança.
 Para se tornar um hero da comunidade, você precisa contribuir organizando eventos, criando conteúdo ou ajudando como staffing de outros eventos de forma recorrente.
 
-### Organizador(a) de meetups
+### Afiliado
 Clique aqui para [saber o que é um meetup](https://github.com/DeveloperParana/manual-devpr/wiki/Página-do-participantes#conheça-os-diferentes-tipos-de-eventos) e clique aqui para [saber como para organizar um meetup](https://github.com/DeveloperParana/manual-devpr/wiki/Como-criar-um-novo-grupo-de-Meetup).
 Para ser um **afiliado**, você precisa organizar meetups com uma recorrência mínima de 2 meses.
 Nossa rede de líderes irá te ajudar a buscar tudo o que você precisa para viabilizar seu evento.
