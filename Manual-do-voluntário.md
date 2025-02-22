@@ -33,20 +33,21 @@ Nossa rede de líderes irá te ajudar a buscar tudo o que você precisa para via
 Irá dar suporte no dia que um evento for ocorrer, como cuidar do palco, ajudar no check-in, organizar algum espaço e etc.
 
 ### Mentoria
-Disponibilizar horários do seu tempo para oferecer mentorias gratuitas para a comunidade através de codaqui.dev/quero/mentoria
+Disponibilizar horários do seu tempo para oferecer mentorias gratuitas para a comunidade através da [Codaqui](codaqui.dev/quero/mentoria)
 
 ### Organizador de conferência
-Clique aqui para saber o que é uma conferência.
+Clique aqui para [saber o que é uma conferência](https://github.com/DeveloperParana/manual-devpr/wiki/Página-do-participantes#conheça-os-diferentes-tipos-de-eventos).
 
 ## Como se tornar um voluntário
 
-Primeiro passo é se inscrever nesse formulário: https://forms.gle/X9bmT5TEnFZdoDAu8
+Estamos revendo esse processo.
+<strike>Primeiro passo é se inscrever nesse formulário: https://forms.gle/X9bmT5TEnFZdoDAu8</strike>
 
 Após isso, você irá receber um e-mail com mais instruções.
 
 ### Requisitos
 
-Disponibilidade de tempo para cumprir com as expectativas do tipo de voluntariado que você deseja participar (2 horas por semana).
+Não existe um requisito mínimo de horas ou quantos eventos você precisa organizar; Como nossa comunidade está construída sobre uma relação de confiança, transparência e respeito, o requisito é ser fiel a esses princípios.
 
 ### Benefícios
 
