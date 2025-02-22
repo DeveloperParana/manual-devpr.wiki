@@ -9,7 +9,7 @@ Se você não encontrou o que procura nesse manual, é sua responsabilidade edit
 
 O DevParaná é uma comunidade criada em Maringá no ano de 2015, com objetivo de conectar todas as pessoas do estado do Paraná que possuam interesse em desenvolvimento de software.
 
-Nossa missão é trazer eventos feitos por pessoas para pessoas.
+Nossa missão é fortalecer o mercado e gerar oportunidades para todas as pessoas que trabalham com tecnologia.
 
 ## Por que ser voluntária(o)?
 
