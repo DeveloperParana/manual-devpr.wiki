@@ -24,5 +24,29 @@ Exemplo de imagem customizada pelo próprio grupo:
 
 <img width="666" alt="image" src="https://github.com/user-attachments/assets/daef68a6-4ec7-41a3-a5a1-b36cde492eea" />
 
+## Criando evento no Meetup.com
+
+Estando na página do [DevPR no Meetup.com](https://www.meetup.com/developerparana), acesse a opção Create event>Create a new event
+
+<img width="500" border="1" alt="image" src="https://github.com/user-attachments/assets/af790672-f628-48b5-8aa6-cdc25ec3ff8d" />
+
+Preencha as informações como Título, data e hora do evento, duração, imagem da divulgação e descrição, local e tópicos (hashtags).
+
+A descrição deve conter mais detalhes sobre o evento e sobre as palestras; lembre-se de ter todos os detalhes replicados na página em formato de texto, pois dessa forma garantiremos acessibilidade para quem tem baixa visão.
+
+Lembre-se também de confirmar a capacidade máxima do local que está sediando o evento e sempre disponibilize **20% a mais** da capacidade nominal do local; Como o evento é grátis, é muito comum as pessoas confirmarem presença e não aparecerem no dia.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f27b68b5-aafc-41b7-8e35-339d816ab181" />
 
 
+## Divulgando pelo Meetup.com
+
+## Divulgando no Linkedin
+
+## Divulgando no Instagram
+
+## Divulgando no Whatsapp
+
+
+
+****
