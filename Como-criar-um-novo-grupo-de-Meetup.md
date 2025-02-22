@@ -5,11 +5,11 @@
 Os únicos requisitos para criar um grupo de meetup são: **liderança, criatividade e dedicação**.
 
 Tendo você esses requisitos, os próximos passos serão levantar: 
-1. Data
-1. Local
-1. Participantes
-1. Conteúdo
-1. Alimentação (Opcional)
+1. [Data](wiki/Como-criar-um-novo-grupo-de-Meetup#qual-data-escolher)
+1. [Local](wiki/Como-criar-um-novo-grupo-de-Meetup/_edit#local)
+1. [Participantes](wiki/Como-criar-um-novo-grupo-de-Meetup/_edit#participantes)
+1. [Conteúdo](wiki/Como-criar-um-novo-grupo-de-Meetup/_edit#conteúdo)
+1. [Alimentação (Opcional)](wiki/Como-criar-um-novo-grupo-de-Meetup/_edit#alimentação)
 
 ## Data
 
