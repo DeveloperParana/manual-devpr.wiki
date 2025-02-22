@@ -11,6 +11,8 @@ Tendo você esses requisitos, os próximos passos serão levantar:
 1. [Conteúdo](wiki/Como-criar-um-novo-grupo-de-Meetup/_edit#conteúdo)
 1. [Alimentação (Opcional)](wiki/Como-criar-um-novo-grupo-de-Meetup/_edit#alimentação)
 
+Ao definir todos os itens, veja como [cadastrar e divulgar seu Meetup](wiki/Cadastrando-e-divulgando-seu-Meetup).
+
 ## Data
 
 ### Qual data escolher?
