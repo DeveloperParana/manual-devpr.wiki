@@ -40,6 +40,18 @@ Lembre-se também de confirmar a capacidade máxima do local que está sediando 
 
 
 ## Divulgando pelo Meetup.com
+Nós temos mais de 6 mil pessoas que podem ser atingidas por e-mail através do meetup.com
+Para isso, uma vez que o evento já está cadastrado e publicado, vá até a página do evento e selecione _Organizer tools > Contact Attendees_:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4c95bdc5-373f-4d2f-9b09-bca8810017a3" />
+
+Selecione a opção **All members** para enviar para todos os inscritos que escolheram receber informações da comunidade e elabore um Assunto e Corpo de e-mail:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/330bb9f8-f0da-46f3-9e6e-5e28d0a64d81" />
+
+Após concluido, você pode pré-visualizar a mensagem clicando em **See Preview** ou enviar para a comunidade clicando em **Send Message**.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ecd6b6a8-86ad-4ede-8f47-32de5a9108ff" />
 
 ## Divulgando no Linkedin
 
