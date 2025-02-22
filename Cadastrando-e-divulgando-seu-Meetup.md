@@ -55,9 +55,17 @@ Após concluido, você pode pré-visualizar a mensagem clicando em **See Preview
 
 ## Divulgando no Linkedin
 
+Solicite pelo [Whatsapp](https://web.whatsapp.com/send?phone=5546999362033), informando título do evento, imagem de divulgação e link do meetup.com
+
+
 ## Divulgando no Instagram
 
+Solicite pelo [Whatsapp](https://web.whatsapp.com/send?phone=5546999362033), informando título do evento, imagem de divulgação e link do meetup.com
+
+
 ## Divulgando no Whatsapp
+
+Uma vez cadastrado no meetup.com, ele será anunciado para todo mundo na Segunda-feira da mesma semana que o evento vai ocorrer; Você não precisa tomar nenhuma ação para que isso aconteça.
 
 
 
