@@ -13,10 +13,10 @@ Nossa missão é fortalecer o mercado e gerar oportunidades para todas as pessoa
 
 ## Por que ser voluntária(o)?
 
-Networking: Conheça outras pessoas e profissionais da área.
-Aprendizado: Aprenda novas tecnologias e aprimore suas habilidades
-Desenvolvimento pessoal: Aqui você vai poder desenvolver habilidades de organização, liderança e comunicação.
-Devolver à comunidade: Contribuir com o crescimento da comunidade, permitindo que outras pessoas sejam impactadas pelo nosso trabalho.
+- Networking: Conheça outras pessoas e profissionais da área.
+- Aprendizado: Aprenda novas tecnologias e aprimore suas habilidades
+- Desenvolvimento pessoal: Aqui você vai poder desenvolver habilidades de organização, liderança e comunicação.
+- Devolver à comunidade: Contribuir com o crescimento da comunidade, permitindo que outras pessoas sejam impactadas pelo nosso trabalho.
 
 ## Tipos de voluntariado
 
