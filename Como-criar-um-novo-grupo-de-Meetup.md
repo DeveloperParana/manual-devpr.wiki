@@ -1,4 +1,4 @@
-<p><i>⚠️ Esta página está em melhorias! Todos são convidados a editar e contribuir</i></p>
+<p><i>⚠️ Esta página está em melhorias! Todos são convidados a editar e contribuir!</i></p>
 
 # Criando um novo grupo de Meetup
 
