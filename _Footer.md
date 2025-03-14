@@ -13,7 +13,7 @@
   <tr>
     <td><a href="https://devpr.org"><img src="https://github.com/user-attachments/assets/a84bd61b-59e2-44b2-a14a-16337ed8c73a" width="40" /></a></td>
     <td><a href="#"><img src="https://github.com/user-attachments/assets/caf735ce-1c06-44dd-99ba-a0c2eac03826" width="40" /></a></td>
-    <td><a href="#"><img src="https://github.com/user-attachments/assets/cd4dbdfc-ef15-49fc-9f74-34c4f87dc8c2" width="40" /></a></td>
+    <td><a href="https://discord.gg/GnWZRcSHjc"><img src="https://github.com/user-attachments/assets/cd4dbdfc-ef15-49fc-9f74-34c4f87dc8c2" width="40" /></a></td>
     <td><a href="https://www.linkedin.com/company/devparana"><img src="https://github.com/user-attachments/assets/10d8a686-e5ea-464a-82b4-938719632b72" width="40" /></a></td>
     <td><a href="https://instagram.com/devparana"><img src="https://github.com/user-attachments/assets/5d9cb464-313d-4e7d-a871-4f44f29daeb3" width="40" /></a></td>
   </tr>
