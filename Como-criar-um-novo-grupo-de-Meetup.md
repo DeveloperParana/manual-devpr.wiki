@@ -110,6 +110,9 @@ Em primeiro lugar (e o que costuma ter mais sucesso), é encontrar um patrocinad
 
 Caso nenhuma empresa esteja disposta a lhe patrocinar, você ainda tem uma saída de solicitar reembolso para um coffee. Saiba mais enviando um email para comunidade@devpr.org
 
+No momento da compra é importante você guardar a nota fiscal e, de preferência, pedir a nota com o CNPJ da associação: 
+- Associação Codaqui - 44.593.429/0001-05.
+
 O ideal é fechar parcerias e sempre honrar com os compromissos, assim seu meetup sempre terá todos os requisitos de um grupo bem sucedido.
 
 # Conclusão
