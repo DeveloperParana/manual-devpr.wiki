@@ -1,4 +1,15 @@
-Todas as movimentações financeiras da comunidade estão disponíveis através do portal do [OpenCollective do DevParaná](https://opencollective.com/codaqui/projects/devpr)
+Todas as movimentações financeiras da comunidade estão disponíveis através do portal do [OpenCollective do DevParaná](https://opencollective.com/codaqui/projects/
+
+## Dados de reembolso
+
+**CNPJ:** [44.593.429/0001-05](https://cnpj.biz/44593429000105)  
+**Razão Social:** Associacao Codaqui  
+**Logradouro:** Rua Pioneira Lucia Antoniassi Iwamura, 1805  
+**Complemento:** Casa A  
+**Bairro:** Jardim Atami  
+**CEP:** 87062-235  
+**Município:** Maringá  
+**Estado:** Paraná  
 
 ## Requisitos
 
