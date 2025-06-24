@@ -1,4 +1,4 @@
-Todas as movimentações financeiras da comunidade estão disponíveis através do portal do [OpenCollective do DevParaná](https://opencollective.com/codaqui/projects/
+Todas as movimentações financeiras da comunidade estão disponíveis através do portal do [OpenCollective do DevParaná](https://opencollective.com/codaqui/projects/)
 
 ## Dados de reembolso
 
